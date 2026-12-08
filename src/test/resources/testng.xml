@@ -1,0 +1,14 @@
+<suite name="SauceDemo Suite">
+
+<listeners>
+<listener class-name="com.jiji.listener.TestListener"/>
+</listeners> 
+<test name="SauceDemo Test">
+<classes>
+<class name="com.jiji.Test.LoginTest"/>
+<class name="com.jiji.Test.ProductTest"/>
+<class name="com.jiji.Test.CartTest"/>
+<class name="com.jiji.Test.CheckoutTest"/>
+</classes>
+</test>
+</suite>

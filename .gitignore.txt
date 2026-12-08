@@ -1,0 +1,7 @@
+# Generated files
+target/
+test-output/
+reports/
+
+# Eclipse workspace settings
+.settings/
